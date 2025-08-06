@@ -1,0 +1,17 @@
+streamlit
+tensorflow
+scikit-learn
+pandas
+numpy
+matplotlib
+
+
+
+
+
+
+
+
+
+
+
